@@ -1,0 +1,125 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #04291d, #0f1f13);
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+/* APP CONTAINER */
+.app {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* HEADER */
+header.hero {
+  text-align: center;
+}
+
+header.hero h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #22c55e, #f97316);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+header.hero p {
+  margin-top: 0.5rem;
+  opacity: 0.8;
+}
+
+/* PANELS */
+.panel {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+}
+
+.panel h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #22c55e;
+}
+
+/* GRID PANELS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* CARDS */
+.card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #a5f3fc;
+}
+
+/* COLOR CODING FOR CLASS TYPES */
+.vehicle {
+  border-left: 6px solid #22c55e; /* green */
+}
+
+.car {
+  border-left: 6px solid #16a34a; /* darker green */
+}
+
+.electric {
+  border-left: 6px solid #f97316; /* tangerine */
+}
+
+.animal {
+  border-left: 6px solid #22c55e; /* green */
+}
+
+.smartphone {
+  border-left: 6px solid #f97316; /* tangerine */
+}
+
+/* OUTPUT BOX */
+pre {
+  background: rgba(0,0,0,0.5);
+  border-radius: 10px;
+  padding: 1rem;
+  min-height: 60px;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+  color: #d1fae5;
+  border: 1px dashed rgba(255,255,255,0.15);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  opacity: 0.6;
+  font-size: 0.85rem;
+}
